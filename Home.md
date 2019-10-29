@@ -13,6 +13,7 @@ Nel complesso il risultato finito deve avere:
 * 1 salotto
 
 > PERSONAGGI
+
 Per raggiungere il l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
 1. L'architetto: studio TizioCaioESemprogno
 2. L'azienda edile: ristrutturazione S.r.l.
@@ -20,6 +21,7 @@ Per raggiungere il l'obbiettivo devo contattare una serie di persone per iniziar
 4. I permessi: comune e condominio
 
 > RISCHI
+
 Durante la ristrutturazione potrei venire incontro a dei rischi 
 
 
