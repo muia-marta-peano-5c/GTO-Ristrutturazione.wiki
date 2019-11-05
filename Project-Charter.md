@@ -59,5 +59,7 @@ Devo poi considerare e tenere da parte una percentuale di denaro destinata per g
 9.Completamento installazione accessori
 
 
+> AMBITO PROGETTO
+![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
 
 
