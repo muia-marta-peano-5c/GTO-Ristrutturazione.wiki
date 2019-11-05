@@ -46,7 +46,17 @@ Quindi partendo dalla lista delle attività come definito nell'ambito del proget
 Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
 
 > PIANO LOGICO TEMPORALE
+![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
 
+1. Discussione del progetto con l'architetto
+2. Scelta del progetto
+3. Ottenere i permessi dal comune e dal condominio
+4. Inizio dei lavori 
+5.Sostituzione tubature 
+6.Sostituzione impianto elettrico 
+7.Installazione soggiorno 
+8.Ristrutturazione bagno 
+9.Completamento installazione accessori
 
 
 
