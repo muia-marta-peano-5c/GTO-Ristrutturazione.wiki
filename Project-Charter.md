@@ -26,15 +26,17 @@ Il progetto deve essere completato entro i 6 mesi.
 
 > ATTORI PRINCIPALI e il rispettivo RUOLO
 
-Per raggiungere il l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
+Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
+
 1. L'architetto: studio TizioCaioESemprogno
-2. L'azienda edile: ristrutturazione S.r.l.
+2. L'azienda edile: ristrutturazione M.c.s.
 3. I finanzieri: Genitori, banca
 4. I permessi: comune e condominio
+5. Disturbati: condomini
 
 > RISCHI
 
-Durante la ristrutturazione potrei venire incontro a dei rischi 
-
+Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi; possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
+Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari lavori nei tempi previsti.
 
 
