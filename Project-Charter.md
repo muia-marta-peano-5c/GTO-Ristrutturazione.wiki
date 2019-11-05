@@ -39,4 +39,15 @@ Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i
 Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi; possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
 Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari lavori nei tempi previsti.
 
+> COSTI
+
+Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
+Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
+Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
+
+> PIANO LOGICO TEMPORALE
+
+
+
+
 
