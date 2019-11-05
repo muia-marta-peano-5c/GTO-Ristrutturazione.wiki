@@ -1,1 +1,40 @@
-ddd
+### PROGETTAZIONE
+
+> DESCRIZIONE IDEA
+
+Devo ristrutturare l'appartamento ereditato dai nonni per avvicinarlo ai miei gusti personali.
+L'appartamento è medio grande e vorrei che ci fosse la stanza da letto per me e una stanza da letto per gli ospiti, un ufficio dove potermi concentrare mentre lavoro e un grande salotto accogliente.
+
+> BENEFICI DELLA RISTRUTTURAZIONE
+
+1. Appartamento con un aspetto più giovanile, che rispecchi le mie esigenze
+2. Ambienti luminosi e spaziosi
+3. Cucina spaziosa con tutti gli elettrodomestici necessari
+4. Camera per ospiti utile per invitare amici e parenti
+
+> OBBIETTIVO FINALE
+
+Nel complesso il risultato finito deve avere:
+* 2 camere da letto (1 personale, 1 per gli ospiti)
+* 1 bagno che possa ospitare lavatrice e vasca da bagno
+* 1 cucina che sia abbastanza grande per ospitare tutti gli elettrodomestici necessari
+* 1 sala da pranzo
+* 1 studio
+* 1 salotto
+
+Il progetto deve essere completato entro i 6 mesi.
+
+> ATTORI PRINCIPALI e il rispettivo RUOLO
+
+Per raggiungere il l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
+1. L'architetto: studio TizioCaioESemprogno
+2. L'azienda edile: ristrutturazione S.r.l.
+3. I finanzieri: Genitori, banca
+4. I permessi: comune e condominio
+
+> RISCHI
+
+Durante la ristrutturazione potrei venire incontro a dei rischi 
+
+
+
