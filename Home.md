@@ -14,7 +14,6 @@ Una volta che si e' definito quello che si vuole realizzare, c'e' un lavoro di p
 
 Il Project Charter e' il primo documento redatto del progetto di ristrutturazione dell'appartamento. Ha lo scopo di aiutare il Project Manager a pensare in maniera ordinata, progressiva, e completa a tutti gli aspetti che dovranno essere affrontati. Inoltre il Project Charter e' il documento che aiuta a stabilire la comunicazione tra gli Attori principali del progetto.
 
-> GESTIONE PROGETTO
-
 > PROJECT MANAGER
 
+Con Project Management (in italiano gestione di progetto), in ingegneria gestionale ed economia aziendale, si intende l'insieme delle attività di back office e front office aziendale, svolte tipicamente da una o più figure dedicate e specializzate dette project manager, volte all'analisi, progettazione, pianificazione e realizzazione degli obiettivi di un progetto, gestendolo in tutte le sue caratteristiche e fasi evolutive, nel rispetto di precisi vincoli.
