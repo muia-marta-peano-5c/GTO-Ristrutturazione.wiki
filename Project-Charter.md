@@ -45,6 +45,11 @@ Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i
 Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi; possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
 Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari lavori nei tempi previsti.
 
+***
+![ristrutturazione-bagno-agevolazioni](https://user-images.githubusercontent.com/56298553/68650415-4226f680-0525-11ea-8ca1-faba74b1ffcd.jpg)
+
+***
+
 > COSTI
 
 Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
@@ -52,18 +57,20 @@ Quindi partendo dalla lista delle attività come definito nell'ambito del proget
 Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
 
 > PIANO LOGICO TEMPORALE
-![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
 
 1. Discussione del progetto con l'architetto
 2. Scelta del progetto
 3. Ottenere i permessi dal comune e dal condominio
-4. Inizio dei lavori 
-5.Sostituzione tubature 
-6.Sostituzione impianto elettrico 
-7.Installazione soggiorno 
-8.Ristrutturazione bagno 
-9.Completamento installazione accessori
+4. Inizio dei lavori                                                
+5. Sostituzione tubature                                    
+6. Sostituzione impianto elettrico                                     
+7. Installazione soggiorno                                   
+8. Ristrutturazione bagno                            
+9. Completamento installazione accessori              
 
+![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
+
+***
 
 > AMBITO PROGETTO
 
