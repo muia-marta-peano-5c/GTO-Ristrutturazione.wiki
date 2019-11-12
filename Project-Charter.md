@@ -24,6 +24,12 @@ Nel complesso il risultato finito deve avere:
 
 Il progetto deve essere completato entro i 6 mesi.
 
+***
+
+![progetto-per-ristrutturazione-gratuita](https://user-images.githubusercontent.com/56298553/68650211-ba40ec80-0524-11ea-811d-1a4bf83ef210.jpg)
+
+***
+
 > ATTORI PRINCIPALI e il rispettivo RUOLO
 
 Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
