@@ -61,6 +61,7 @@ Devo poi considerare e tenere da parte una percentuale di denaro destinata per g
 
 > AMBITO PROGETTO
 
+L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
 
 ![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
 
