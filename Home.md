@@ -8,6 +8,10 @@ Una volta che si e' definito quello che si vuole realizzare, c'e' un lavoro di p
 
 ***
 
+![ristrutturare-casa-quanto-costa-640x342](https://user-images.githubusercontent.com/56298553/68650115-7b129b80-0524-11ea-9c1c-de46c65dab8b.jpg)
+
+***
+
 ### TEORIA
 
 > PROJECT CHARTER
