@@ -56,6 +56,14 @@ Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le no
 Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
 Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
 
+
+> AMBITO PROGETTO
+
+L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
+
+![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
+
+
 > PIANO LOGICO TEMPORALE
 
 1. Discussione del progetto con l'architetto
