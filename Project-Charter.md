@@ -65,17 +65,11 @@ Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci 
 
 ***
 
-> PIANO LOGICO TEMPORALE
+> PIANO LOGICO TEMPORALE (Gantt)
 
-1. Discussione del progetto con l'architetto
-2. Scelta del progetto
-3. Ottenere i permessi dal comune e dal condominio
-4. Inizio dei lavori                                                
-5. Sostituzione tubature                                    
-6. Sostituzione impianto elettrico                                     
-7. Installazione soggiorno                                   
-8. Ristrutturazione bagno                            
-9. Completamento installazione accessori              
+Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo passo grazie alle task e alle milestones.
+
+           
 
 ![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
 
