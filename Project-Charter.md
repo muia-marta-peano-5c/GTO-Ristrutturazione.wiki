@@ -42,7 +42,7 @@ Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i
 
 ***
 
-> AMBITO PROGETTO
+> AMBITO PROGETTO (Work Breakdown Structure)
 
 L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
 
