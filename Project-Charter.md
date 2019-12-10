@@ -55,8 +55,10 @@ Questo e' utile per dichiarare i confini del progetto in modo che siano chiari a
 
 > RISCHI
 
-Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi; possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
-Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari lavori nei tempi previsti.
+Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi, possono esserci imprevisti come:
+* Danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
+* Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari lavori nei tempi previsti.
+* Oppure la qualità' del lavoro potrebbe non essere soddisfacente e quindi l'appartamento potrebbe non essere cosi' accogliente
 
 ***
 ![ristrutturazione-bagno-agevolazioni](https://user-images.githubusercontent.com/56298553/68650415-4226f680-0525-11ea-8ca1-faba74b1ffcd.jpg)
