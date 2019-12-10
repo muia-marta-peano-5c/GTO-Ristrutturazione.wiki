@@ -40,6 +40,16 @@ Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i
 4. I permessi: comune e condominio
 5. Disturbati: condomini
 
+***
+
+> AMBITO PROGETTO
+
+L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
+
+![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
+
+***
+
 > RISCHI
 
 Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci saranno cose a cui non ho pensato che possono poi fare aumentare i costi e allungare i tempi; possono esserci imprevisti, come danni all'appartamento o ai vicini che possono far aumentare i costi e allungare i tempi.
@@ -55,14 +65,6 @@ Architetto, azienda edile, comune e/o condominio potrebbero non svolgere i vari 
 Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
 Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
 Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
-
-***
-
-> AMBITO PROGETTO
-
-L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
-
-![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
 
 ***
 
