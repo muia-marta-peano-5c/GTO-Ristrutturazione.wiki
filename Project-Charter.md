@@ -34,17 +34,20 @@ Il progetto deve essere completato entro i 6 mesi.
 
 Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i lavori, tra cui:
 
-1. L'architetto: studio TizioCaioESemprogno
-2. L'azienda edile: ristrutturazione M.c.s.
-3. I finanzieri: Genitori, banca
-4. I permessi: comune e condominio
-5. Disturbati: condomini
+1. Committente: Me medesimo
+2. Project Manager: Me medesimo
+3. L'architetto: studio TizioCaioESemprogno
+4. L'azienda edile: ristrutturazione M.c.s.
+5. I finanzieri: Genitori, banca
+6. I permessi: comune e condominio
+7. Disturbati: condomini
 
 ***
 
 > AMBITO PROGETTO (Work Breakdown Structure)
 
-L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
+L'ambito del progetto definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
+Questo e' utile per dichiarare i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
 ![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
 
