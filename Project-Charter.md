@@ -65,14 +65,6 @@ Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci 
 
 ***
 
-> COSTI
-
-Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
-Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
-Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
-
-***
-
 > PIANO LOGICO TEMPORALE
 
 1. Discussione del progetto con l'architetto
@@ -88,6 +80,30 @@ Devo poi considerare e tenere da parte una percentuale di denaro destinata per g
 ![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
 
 ***
+> COSTI
 
-+
+Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
+Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
+Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
+
+***
+
+> Verifica dell'avanzamento dei Lavori
+
+Infine, come illustrato precedentemente nel Grafico di Gantt, per garantire il corretto andamento del progetto si devono identificare delle Milestones.
+Le Milestones sono delle verifiche che fissiamo noi che ci permettono di verificare il corretto andamento del progetto.
+1. Proposte dell'architetto
+2. Scelta del progetto
+3. Richiesta dei permessi comunali e condominiali
+4. Completamento Demolizione
+5. Inizio lavori
+6. Completamento muri
+7. Acquisto cucina
+8. Acquisto mobili
+9. Acquisto Accessori/Arredabili
+10. Versamento Dem.
+11. Installazione Pavimento e Parquet
+12. Realizzazione Impianto Elettrico
+13. Installazione Climatizzatore
+
 
