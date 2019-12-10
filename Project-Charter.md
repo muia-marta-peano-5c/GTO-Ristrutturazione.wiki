@@ -49,7 +49,7 @@ Per raggiungere l'obbiettivo devo contattare una serie di persone per iniziare i
 L'ambito del progetto definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. 
 Questo e' utile per dichiarare i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 
-![gpo](https://user-images.githubusercontent.com/56298553/68222065-b6740e00-ffea-11e9-9a95-9b953d5067d4.PNG)
+
 
 ***
 
