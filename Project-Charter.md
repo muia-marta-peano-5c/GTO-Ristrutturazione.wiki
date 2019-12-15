@@ -70,8 +70,7 @@ Durante la ristrutturazione potrei venire incontro a dei rischi, sicuramente ci 
 Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo passo grazie alle task e alle milestones.
 
            
-
-![Software Development](https://user-images.githubusercontent.com/56298553/68219867-005af500-ffe7-11e9-9a17-3482e3b4dc0e.png)
+![Software Development](https://user-images.githubusercontent.com/56298553/70866131-24a2dd80-1f66-11ea-9098-79091b33d090.png)
 
 ***
 > COSTI
