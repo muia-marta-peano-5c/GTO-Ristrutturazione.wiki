@@ -22,7 +22,7 @@ Nel complesso il risultato finito deve avere:
 * 1 studio
 * 1 salotto
 
-Il progetto deve essere completato entro i 6 mesi.
+Il progetto deve essere completato entro i 6 mesi e non devo sforare il mio budget di 22.000€
 
 ***
 
@@ -79,6 +79,11 @@ Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo
 Dobbiamo verificare quanto denaro siamo disposti a spendere per realizzare le nostre idee e quanto ci possiamo permettere.
 Quindi partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. 
 Devo poi considerare e tenere da parte una percentuale di denaro destinata per gli imprevisti e per le attività a cui non ho pensato.
+Stima dei costi:
+* 500 euro = permessi comunali
+* 2000 euro = realizzazione progetto architetto
+* 15000 euro = ristrutturazione dell' appartamento
+* 4500 euro = riserva per imprevisti
 
 ***
 
